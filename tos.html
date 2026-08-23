@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms of Use — Fruit Pair</title>
+  <style>
+    :root { --orange: #FF8C42; --orange-dark: #E06F1F; --ink: #2D3561; --soft: #FFF8E7; }
+    * { box-sizing: border-box; }
+    body { max-width: 760px; margin: 0 auto; padding: 24px 20px 60px;
+           font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+           line-height: 1.65; color: var(--ink); background: var(--soft); }
+    header { display: flex; align-items: center; justify-content: space-between;
+             border-bottom: 2px solid #FFE066; padding-bottom: 12px; margin-bottom: 24px; }
+    header a { color: var(--orange); text-decoration: none; font-weight: 600; }
+    header a:hover { text-decoration: underline; }
+    .lang-switch { font-size: 0.9em; }
+    .lang-switch a { margin-left: 12px; }
+    h1 { color: var(--orange); margin-top: 0; font-size: 1.8em; }
+    h2 { color: var(--orange-dark); margin-top: 1.8em; font-size: 1.2em; }
+    section { display: none; }
+    section.active { display: block; }
+    section + section { border-top: 1px dashed #ddd; margin-top: 40px; padding-top: 24px; }
+    .meta { color: #888; font-size: 0.9em; }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #eee;
+             font-size: 0.85em; color: #888; text-align: center; }
+    footer a { color: var(--orange); }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html">🍓 Fruit Pair</a>
+    <nav class="lang-switch">
+      <a href="#en">EN</a>
+      <a href="#vn">VN</a>
+      <a href="#zh">ZH</a>
+    </nav>
+  </header>
+
+  <section id="en" class="active">
+    <h1>Terms of Use</h1>
+    <p class="meta">Effective date: 2026-08-20</p>
+
+    <h2>Use of the app</h2>
+    <p>Fruit Pair is provided free of charge for personal, non-commercial use.
+       You may not reverse-engineer, decompile, or redistribute the app or its assets.</p>
+
+    <h2>Warranty disclaimer</h2>
+    <p>The app is provided "as is" without warranty of any kind. We are not
+       liable for any damages arising from its use.</p>
+
+    <h2>Children</h2>
+    <p>The app is designed for kids ages 6–9 under parental supervision.
+       See our <a href="privacy.html">Privacy Policy</a> for details on
+       COPPA / GDPR-K compliance.</p>
+
+    <h2>Changes</h2>
+    <p>These terms may change. Continued use after changes means acceptance
+       of the new terms.</p>
+
+    <h2>Contact</h2>
+    <p>Support: brilliantkidsstudio@gmail.com</p>
+  </section>
+
+  <section id="vn">
+    <h1>Điều khoản Sử dụng</h1>
+    <p class="meta">Ngày hiệu lực: 20/08/2026</p>
+
+    <h2>Sử dụng ứng dụng</h2>
+    <p>Fruit Pair được cung cấp miễn phí cho mục đích cá nhân, phi
+       thương mại. Bạn không được dịch ngược, decompile, hoặc phân phối lại
+       ứng dụng hoặc tài nguyên trong đó.</p>
+
+    <h2>Tuyên bố từ chối bảo đảm</h2>
+    <p>Ứng dụng được cung cấp "nguyên trạng" không có bảo đảm dưới bất kỳ
+       hình thức nào. Chúng tôi không chịu trách nhiệm cho thiệt hại phát sinh
+       từ việc sử dụng.</p>
+
+    <h2>Trẻ em</h2>
+    <p>Ứng dụng dành cho trẻ 6–9 tuổi dưới sự giám sát của phụ huynh.
+       Xem <a href="privacy.html">Chính sách Quyền riêng tư</a> để biết chi tiết
+       về tuân thủ COPPA / GDPR-K.</p>
+
+    <h2>Thay đổi</h2>
+    <p>Điều khoản có thể thay đổi. Tiếp tục sử dụng sau thay đổi nghĩa là
+       chấp nhận các điều khoản mới.</p>
+
+    <h2>Liên hệ</h2>
+    <p>Hỗ trợ: brilliantkidsstudio@gmail.com</p>
+  </section>
+
+  <section id="zh">
+    <h1>使用条款</h1>
+    <p class="meta">生效日期: 2026-08-20</p>
+
+    <h2>应用使用</h2>
+    <p>水果连连看免费提供给个人非商业用途。不得反向工程、反编译或重新分发本应用及其资源。</p>
+
+    <h2>免责声明</h2>
+    <p>应用按"原样"提供,不附带任何形式的保证。我们对因使用而产生的损害不承担责任。</p>
+
+    <h2>儿童</h2>
+    <p>本应用专为 6–9 岁儿童在家长监督下使用而设计。
+       详见 <a href="privacy.html">隐私政策</a> 了解 COPPA / GDPR-K 合规细节。</p>
+
+    <h2>变更</h2>
+    <p>本条款可能变更。变更后继续使用即表示接受新条款。</p>
+
+    <h2>联系方式</h2>
+    <p>支持: brilliantkidsstudio@gmail.com</p>
+  </section>
+
+  <footer>
+    <p><a href="index.html">← Home</a> &nbsp;·&nbsp; <a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+
+  <script>
+    function pickLang() {
+      const want = (location.hash || '#en').replace('#', '');
+      const valid = ['en', 'vn', 'zh'].includes(want) ? want : 'en';
+      document.querySelectorAll('section').forEach(s => s.classList.toggle('active', s.id === valid));
+      document.documentElement.lang = valid;
+    }
+    window.addEventListener('hashchange', pickLang);
+    pickLang();
+  </script>
+</body>
+</html>

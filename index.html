@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fruit Pair — Match fruits, no ads, no data collection</title>
+  <meta name="description" content="A free, offline, ad-free fruit-matching game for kids 6-9. Built by an indie dev who hates dark patterns.">
+  <meta property="og:title" content="Fruit Pair">
+  <meta property="og:description" content="Free fruit-matching game for kids 6-9. No ads, no data, fully offline.">
+  <meta property="og:type" content="website">
+  <style>
+    :root { --orange: #FF8C42; --orange-dark: #E06F1F; --red: #FF4D6D;
+            --yellow: #FFE066; --green: #95E06C; --teal: #4ECDC4;
+            --ink: #2D3561; --soft: #FFF8E7; --pill: #FFF4D1; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 0; min-height: 100vh;
+           font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+           color: var(--ink); background: linear-gradient(180deg, #FFF8E7 0%, #FFE4B5 100%); }
+    main { max-width: 760px; margin: 0 auto; padding: 60px 24px 80px; }
+    .hero { text-align: center; margin-bottom: 56px; }
+    .logo { font-size: 96px; line-height: 1; margin-bottom: 16px; }
+    h1 { font-size: 2.4em; margin: 0 0 8px; color: var(--orange); }
+    .tag { color: var(--ink); font-size: 1.15em; opacity: 0.8; margin: 0 0 24px; }
+    .badges { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+    .badge { display: inline-block; padding: 6px 14px; background: white;
+             border: 2px solid var(--yellow); border-radius: 999px; font-size: 0.9em;
+             font-weight: 600; }
+    .badge.green { border-color: var(--green); color: #6FA84A; }
+    .badge.teal  { border-color: var(--teal);  color: #2EA89F; }
+    .badge.red   { border-color: var(--red);   color: #C9304E; }
+
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 40px 0; }
+    @media (max-width: 540px) { .grid { grid-template-columns: 1fr; } }
+    .card { background: white; border-radius: 18px; padding: 20px 22px;
+            border: 2px solid var(--yellow); }
+    .card h3 { margin: 0 0 6px; color: var(--orange-dark); font-size: 1.1em; }
+    .card p { margin: 0; font-size: 0.95em; line-height: 1.5; }
+
+    .links { text-align: center; margin: 32px 0 16px; }
+    .links a { display: inline-block; margin: 6px 8px; padding: 10px 20px;
+               background: var(--orange); color: white; border-radius: 999px;
+               text-decoration: none; font-weight: 600; }
+    .links a:hover { background: var(--orange-dark); }
+    .links a.muted { background: white; color: var(--orange); border: 2px solid var(--orange); }
+
+    footer { text-align: center; color: #888; font-size: 0.85em; margin-top: 40px;
+             padding-top: 24px; border-top: 1px solid #eee; }
+    footer a { color: var(--orange); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="hero">
+      <div class="logo">🍓</div>
+      <h1>Fruit Pair</h1>
+      <p class="tag">A friendly fruit-matching puzzle for kids 6–9.</p>
+      <div class="badges">
+        <span class="badge green">No ads</span>
+        <span class="badge teal">No data collection</span>
+        <span class="badge red">Fully offline</span>
+        <span class="badge">COPPA + GDPR-K</span>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>🎯 60 levels, 12 worlds</h3>
+        <p>Garden, Ocean, Jungle, Mountain, Desert, Sky, Arctic, Volcano, Space,
+           Rainbow, Candy, Magic — each with its own fruits, accessories,
+           and themed backgrounds.</p>
+      </div>
+      <div class="card">
+        <h3>🌍 Trilingual</h3>
+        <p>中文 · Tiếng Việt · English. Children play in their own language;
+           parents read the app's policies in any of the three.</p>
+      </div>
+      <div class="card">
+        <h3>🎨 Built for small hands</h3>
+        <p>Big touch targets (44dp+), gentle non-punishing time limits,
+           positive reinforcement only. Designed against current research
+           on cognitive development at ages 6–9.</p>
+      </div>
+      <div class="card">
+        <h3>🛡️ No tricks</h3>
+        <p>No accounts. No chat. No "watch a video to continue". No
+           variable-reward gambling patterns. Reset progress at any time
+           from the in-app Settings.</p>
+      </div>
+    </div>
+
+    <div class="links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a class="muted" href="tos.html">Terms of Use</a>
+    </div>
+
+    <footer>
+      <p>Built by <strong>Brilliant Kids Studio</strong> · contact:
+         <a href="mailto:brilliantkidsstudio@gmail.com">brilliantkidsstudio@gmail.com</a></p>
+      <p>This site only hosts the legal pages above. Game source is private.</p>
+    </footer>
+  </main>
+</body>
+</html>
