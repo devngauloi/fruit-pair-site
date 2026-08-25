@@ -32,7 +32,7 @@
     <a href="index.html">🍓 Fruit Pair</a>
     <nav class="lang-switch">
       <a href="#en">EN</a>
-      <a href="#vn">VN</a>
+      <a href="#de">DE</a>
       <a href="#zh">ZH</a>
     </nav>
   </header>
@@ -63,32 +63,32 @@
     <p>Support: brilliantkidsstudio@gmail.com</p>
   </section>
 
-  <section id="vn">
-    <h1>Điều khoản Sử dụng</h1>
-    <p class="meta">Ngày hiệu lực: 24/08/2026</p>
+  <section id="de">
+    <h1>Nutzungsbedingungen</h1>
+    <p class="meta">Gültig ab: 24.08.2026</p>
 
-    <h2>Sử dụng ứng dụng</h2>
-    <p>Fruit Pair được cấp phép cho bạn dùng vào mục đích cá nhân, phi thương
-       mại. Ứng dụng tải về miễn phí; một số nội dung có thể cần một lần mua
-       duy nhất. Bạn không được dịch ngược, decompile, hoặc phân phối lại
-       ứng dụng hoặc tài nguyên trong đó.</p>
+    <h2>Nutzung der App</h2>
+    <p>Fruit Pair wird Ihnen für den persönlichen, nicht gewerblichen Gebrauch
+       lizenziert. Die App ist kostenlos herunterzuladen; für einzelne Inhalte kann
+       ein einmaliger Kauf erforderlich sein. Sie dürfen die App oder ihre Inhalte
+       nicht zurückentwickeln, dekompilieren oder weiterverbreiten.</p>
 
-    <h2>Tuyên bố từ chối bảo đảm</h2>
-    <p>Ứng dụng được cung cấp "nguyên trạng" không có bảo đảm dưới bất kỳ
-       hình thức nào. Chúng tôi không chịu trách nhiệm cho thiệt hại phát sinh
-       từ việc sử dụng.</p>
+    <h2>Gewährleistungsausschluss</h2>
+    <p>Die App wird ohne jede Gewährleistung „wie besehen“ bereitgestellt.
+       Für Schäden, die aus ihrer Nutzung entstehen, haften wir nicht, soweit
+       gesetzlich zulässig.</p>
 
-    <h2>Trẻ em</h2>
-    <p>Ứng dụng dành cho trẻ 6–9 tuổi dưới sự giám sát của phụ huynh.
-       Xem <a href="privacy.html">Chính sách Quyền riêng tư</a> để biết chi tiết
-       về tuân thủ COPPA / GDPR-K.</p>
+    <h2>Kinder</h2>
+    <p>Die App ist für Kinder von 6 bis 9 Jahren unter Aufsicht der Eltern
+       gestaltet. Einzelheiten zur Einhaltung von COPPA / DSGVO-K finden Sie in
+       unserer <a href="privacy.html">Datenschutzerklärung</a>.</p>
 
-    <h2>Thay đổi</h2>
-    <p>Điều khoản có thể thay đổi. Tiếp tục sử dụng sau thay đổi nghĩa là
-       chấp nhận các điều khoản mới.</p>
+    <h2>Änderungen</h2>
+    <p>Diese Bedingungen können sich ändern. Die weitere Nutzung nach einer
+       Änderung gilt als Zustimmung zu den neuen Bedingungen.</p>
 
-    <h2>Liên hệ</h2>
-    <p>Hỗ trợ: brilliantkidsstudio@gmail.com</p>
+    <h2>Kontakt</h2>
+    <p>Support: brilliantkidsstudio@gmail.com</p>
   </section>
 
   <section id="zh">
@@ -120,7 +120,7 @@
   <script>
     function pickLang() {
       const want = (location.hash || '#en').replace('#', '');
-      const valid = ['en', 'vn', 'zh'].includes(want) ? want : 'en';
+      const valid = ['en', 'de', 'zh'].includes(want) ? want : 'en';
       document.querySelectorAll('section').forEach(s => s.classList.toggle('active', s.id === valid));
       document.documentElement.lang = valid;
     }
