@@ -33,6 +33,7 @@
     <nav class="lang-switch">
       <a href="#en">EN</a>
       <a href="#de">DE</a>
+      <a href="#fr">FR</a>
       <a href="#zh">ZH</a>
     </nav>
   </header>
@@ -91,6 +92,36 @@
     <p>Support: brilliantkidsstudio@gmail.com</p>
   </section>
 
+  <section id="fr">
+    <h1>Conditions d’utilisation</h1>
+    <p class="meta">Date d’entrée en vigueur : 24/08/2026</p>
+
+    <h2>Utilisation de l’application</h2>
+    <p>Fruit Pair vous est concédé sous licence pour un usage personnel et non
+       commercial. L’application est téléchargeable gratuitement ; certains
+       contenus peuvent nécessiter un achat unique. Vous ne pouvez ni faire de
+       l’ingénierie inverse, ni décompiler, ni redistribuer l’application ou ses
+       ressources.</p>
+
+    <h2>Exclusion de garantie</h2>
+    <p>L’application est fournie « en l’état », sans garantie d’aucune sorte.
+       Nous ne sommes pas responsables des dommages résultant de son utilisation,
+       dans les limites permises par la loi.</p>
+
+    <h2>Enfants</h2>
+    <p>L’application est conçue pour les enfants de 6 à 9 ans, sous la
+       surveillance d’un parent. Voir notre
+       <a href="privacy.html">politique de confidentialité</a> pour le détail de
+       la conformité COPPA / RGPD-K.</p>
+
+    <h2>Modifications</h2>
+    <p>Ces conditions peuvent changer. Continuer à utiliser l’application après
+       une modification vaut acceptation des nouvelles conditions.</p>
+
+    <h2>Contact</h2>
+    <p>Assistance : brilliantkidsstudio@gmail.com</p>
+  </section>
+
   <section id="zh">
     <h1>使用条款</h1>
     <p class="meta">生效日期: 2026-08-24</p>
@@ -120,7 +151,7 @@
   <script>
     function pickLang() {
       const want = (location.hash || '#en').replace('#', '');
-      const valid = ['en', 'de', 'zh'].includes(want) ? want : 'en';
+      const valid = ['en', 'de', 'fr', 'zh'].includes(want) ? want : 'en';
       document.querySelectorAll('section').forEach(s => s.classList.toggle('active', s.id === valid));
       document.documentElement.lang = valid;
     }

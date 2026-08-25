@@ -35,6 +35,7 @@
     <nav class="lang-switch">
       <a href="#en" data-lang="en">EN</a>
       <a href="#de" data-lang="de">DE</a>
+      <a href="#fr" data-lang="fr">FR</a>
       <a href="#zh" data-lang="zh">ZH</a>
     </nav>
   </header>
@@ -184,6 +185,87 @@
        nach größeren App-Updates erneut.</p>
   </section>
 
+  <section id="fr">
+    <h1>Politique de confidentialité</h1>
+    <p class="meta">Date d’entrée en vigueur : 24/08/2026</p>
+
+    <h2>En résumé</h2>
+    <p><strong>Fruit Pair ne collecte aucune donnée personnelle.</strong>
+       Le jeu fonctionne entièrement sur votre appareil et n’envoie jamais
+       d’informations où que ce soit.</p>
+
+    <h2>Qui nous sommes</h2>
+    <p>Fruit Pair est édité par <strong>Brilliant Kids Studio</strong>.
+       Contact : <code>brilliantkidsstudio@gmail.com</code>.</p>
+
+    <h2>Ce que nous collectons</h2>
+    <ul>
+      <li>Rien qui vous concerne. Ni nom, ni adresse e-mail, ni adresse postale,
+          ni numéro de téléphone, ni photo, ni contacts, ni position, ni
+          identifiant d’appareil.</li>
+      <li>Aucun cookie, aucun traceur, aucun SDK d’analyse, aucun SDK
+          publicitaire.</li>
+    </ul>
+
+    <h2>Ce qui est enregistré sur l’appareil</h2>
+    <p>Pour que le jeu se souvienne de votre progression, les éléments suivants
+       sont enregistrés <em>uniquement sur votre appareil</em> (via Capacitor
+       Preferences, qui s’appuie sur iOS UserDefaults ou Android
+       SharedPreferences) :</p>
+    <ul>
+      <li>Progression dans les niveaux (étoiles par niveau, 1 à 60)</li>
+      <li>Meilleurs temps par niveau</li>
+      <li>Réglages (volume, langue, accessibilité)</li>
+      <li>Compteur de série quotidienne</li>
+      <li>Contenus débloqués (autocollants de fruits, accessoires de la mascotte,
+          thèmes d’arrière-plan)</li>
+    </ul>
+    <p>Ces données ne quittent jamais l’appareil. Désinstaller l’application les
+       supprime.</p>
+
+    <h2>Vie privée des enfants (COPPA / RGPD-K)</h2>
+    <p>Cette application est conçue pour les enfants de <strong>6 à 9 ans</strong>.
+       Elle respecte le Children’s Online Privacy Protection Act (COPPA) des
+       États-Unis et le Règlement général sur la protection des données appliqué
+       aux enfants (RGPD-K). Nous ne collectons sciemment aucune donnée
+       personnelle d’enfant. Il n’y a ni compte, ni messagerie, ni fonctionnalité
+       sociale, ni contenu généré par les utilisateurs.</p>
+
+    <h2>Services tiers</h2>
+    <p>Aucun. L’application fonctionne entièrement hors ligne. Elle n’intègre
+       aucun service tiers d’analyse, de publicité, d’authentification ou de
+       réseau social.</p>
+
+    <h2>Achats intégrés et publicité</h2>
+    <p>Cette application ne contient aucune publicité et n’intègre aucun SDK
+       publicitaire.</p>
+    <p>Les étoiles affichées dans le jeu se gagnent en jouant. Elles ne sont
+       jamais vendues, et il n’existe aucun moyen de les obtenir avec de
+       l’argent.</p>
+    <p>Une version future pourra proposer un achat unique débloquant des niveaux
+       supplémentaires. Un tel achat serait entièrement géré par l’App Store ou le
+       Play Store, se trouverait derrière le contrôle parental, et ne changerait
+       rien à ce que cette application collecte — c’est-à-dire rien. Cette
+       politique sera mise à jour et republiée avant la sortie d’une telle
+       version.</p>
+
+    <h2>Contrôle parental</h2>
+    <p>Les liens externes (cette page de confidentialité, les crédits, la remise à
+       zéro de la progression) sont protégés par un calcul simple que les jeunes
+       enfants ne savent pas résoudre, afin d’éviter les actions accidentelles.</p>
+
+    <h2>Vos droits</h2>
+    <p>Comme nous ne détenons aucune donnée vous concernant, nous n’avons rien à
+       supprimer, à modifier ou à exporter. Vous gardez la maîtrise totale des
+       données présentes sur l’appareil via <em>Réglages → Effacer la
+       progression</em> dans l’application.</p>
+
+    <h2>Modifications de cette politique</h2>
+    <p>Si cette politique change, nous mettrons à jour la date en haut de page.
+       Comme nous n’avons pas vos coordonnées, merci de la relire après les mises
+       à jour importantes de l’application.</p>
+  </section>
+
   <section id="zh">
     <h1>隐私政策</h1>
     <p class="meta">生效日期: 2026-08-24</p>
@@ -244,14 +326,14 @@
   </footer>
 
   <script>
-    // Hash-based language switcher: #en / #de / #zh
+    // Hash-based language switcher: #en / #de / #fr / #zh
     // 2026-08-25: VN retired — nó không còn trong picker của app (I18n.ts
     // SELECTABLE_LANGS), nên một trang pháp lý tiếng Việt phục vụ đúng số
     // người dùng bằng KHÔNG. Thay bằng DE. Danh sách này là chỗ LOAD-BEARING:
     // thiếu 'de' ở đây thì #de rơi về 'en' và cả khối DE không bao giờ hiện.
     function pickLang() {
       const want = (location.hash || '#en').replace('#', '');
-      const valid = ['en', 'de', 'zh'].includes(want) ? want : 'en';
+      const valid = ['en', 'de', 'fr', 'zh'].includes(want) ? want : 'en';
       document.querySelectorAll('section').forEach(s => s.classList.toggle('active', s.id === valid));
       document.documentElement.lang = valid;
     }
